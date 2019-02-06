@@ -1,3 +1,4 @@
 # Taste the Waste
 
 1. [Setup](https://github.com/jonnylin13/taste-the-waste/wiki/Setup)
+2. [Git Guidelines](https://github.com/jonnylin13/taste-the-waste/wiki/Git)
