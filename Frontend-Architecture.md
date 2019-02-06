@@ -1,0 +1,10 @@
+# Flutter
+
+Flutter works using a Widget object. A Widget can be "Stateful" or "Stateless", meaning it either has state variables which affect the UI, or it doesn't. This unified object model allows you to design your own component hierarchy, and so this page will layout the front-end hierarchy of Widgets.
+
+# `main.dart`
+
+* Main entrypoint of the application
+* The bootstrapped Widget is `TasteTheWaste`
+* `AppContainer` contains a `currentIndex` state variable which changes based on the value of the BottomNavigationBar
+* The body of this Widget displays the selected currentIndex Widget, Feed, SubmitPost, and Settings
