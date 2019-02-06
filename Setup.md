@@ -12,9 +12,7 @@ Click [here](https://nodejs.org/en/) to install node & npm.
 
 Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to run `flutter new ...`.
 
-### Add flutter to your PATH (Mac)
-
-[Mac](https://flutter.io/docs/get-started/install/macos)
+### How to add flutter to PATH for Mac
 
 For Mac, update your bash profile with a new path:  
 
