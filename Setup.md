@@ -8,11 +8,11 @@ Click to install [Git](https://git-scm.com/downloads) for your OS.
 
 Click [here](https://nodejs.org/en/) to install node & npm.
 
-3. Install flutter
+## Install flutter
 
 Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to run `flutter new ...`.
 
-3b. Add flutter to your PATH (Mac)
+### Add flutter to your PATH (Mac)
 
 [Mac](https://flutter.io/docs/get-started/install/macos)
 
@@ -25,9 +25,7 @@ If there is an existing path set, separate the existing path with a single colon
 To set the changes, refresh using: source $HOME/.bash_profile, or simply restart the terminal.
 
 
-4. Install Xcode (Mac) or Android Studio (Win)
-5. Install VS Code (Mac) [recommended]
-5. Clone the repository
+## Clone the repository
 6. cd server
 7. run npm install
 8. npm start to test
