@@ -10,7 +10,7 @@ Click [here](https://nodejs.org/en/) to install node & npm.
 
 ## Install flutter
 
-Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to run `flutter new ...`.
+Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to generate a new project.
 
 ### How to add flutter to PATH for Mac
 
@@ -24,15 +24,20 @@ To set the changes, refresh using: source $HOME/.bash_profile, or simply restart
 
 
 ## Clone the repository
-6. cd server
-7. run npm install
-8. npm start to test
-9. cd client
-10. Open VS Code or Android Studio in directory
-11. Run flutter doctor.
-12. Follow instructions in the console
-13. Install Xcode. 
-14. Install Xcode command-line tools using: sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer. 
-15. Run: sudo xcodebuild -license to sign the license agreement.
-16. Setup the iOS simulator by running: open -a Simulator.
-17. Navigate to the client folder in the project repository. Then run: flutter run to start the app in the simulator.
+
+Run `git clone https://github.com/jonnylin13/taste-the-waste.git` in the directory of your choice.
+
+## Make sure server is working
+
+Make the `server/` folder your current directory. Run an `npm install`. Then run `npm start` to make sure the server starts.
+
+## Make sure the client is running
+
+Make the `client/` folder your current directory. Make sure you have a device emulator running, and type `flutter run` in a terminal. The application should start in the emulator.
+
+## Extra help for Mac
+
+1. Install Xcode command-line tools using: sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer. 
+2. Run: `sudo xcodebuild -license` to sign the license agreement.
+3. Setup the iOS simulator by running: `open -a Simulator`.
+4. Navigate to the client folder in the project repository. Then run: flutter run to start the app in the simulator.
