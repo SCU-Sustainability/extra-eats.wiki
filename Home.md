@@ -1,1 +1,3 @@
-Welcome to the taste-the-waste wiki!
+# Taste the Waste
+
+1. [Setup](https://github.com/jonnylin13/taste-the-waste/wiki/Setup)
