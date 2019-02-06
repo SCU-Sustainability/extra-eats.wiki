@@ -2,3 +2,4 @@
 
 1. [Setup](https://github.com/jonnylin13/taste-the-waste/wiki/Setup)
 2. [Git Guidelines](https://github.com/jonnylin13/taste-the-waste/wiki/Git)
+3. [Frontend Architecture](https://github.com/jonnylin13/taste-the-waste/wiki/Frontend-Architecture)
