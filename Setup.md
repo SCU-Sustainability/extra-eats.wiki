@@ -10,17 +10,17 @@ Click [here](https://nodejs.org/en/) to install node & npm.
 
 ## Install flutter
 
-Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to generate a new project.
+Click [here](https://flutter.io/docs/get-started/install). 
+
+Follow the instructions all the way until they require you to generate a new project.
 
 ### How to add flutter to PATH for Mac
 
 For Mac, update your bash profile with a new path:  
 
-`export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin";`
-
-If there is an existing path set, separate the existing path with a single colon, then provide the path of flutter.
-
-To set the changes, refresh using: source $HOME/.bash_profile, or simply restart the terminal.
+1. `export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin";`
+2. If there is an existing path set, separate the existing path with a single colon, then provide the path of flutter.
+3. To set the changes, refresh using: source $HOME/.bash_profile, or simply restart the terminal.
 
 
 ## Clone the repository
@@ -29,11 +29,16 @@ Run `git clone https://github.com/jonnylin13/taste-the-waste.git` in the directo
 
 ## Make sure server is working
 
-Make the `server/` folder your current directory. Run an `npm install`. Then run `npm start` to make sure the server starts.
+1. Make the `server/` folder your current directory.
+2. Run an `npm install`.
+3. Then run `npm start` to make sure the server starts.
 
 ## Make sure the client is running
 
-Make the `client/` folder your current directory. Make sure you have a device emulator running, and type `flutter run` in a terminal. The application should start in the emulator.
+1. Make the `client/` folder your current directory.
+2. Make sure you have a device emulator running, and type `flutter run` in a terminal. 
+
+The application should start in the emulator.
 
 ## Extra help for Mac
 
