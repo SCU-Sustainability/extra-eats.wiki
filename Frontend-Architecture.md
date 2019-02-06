@@ -1,6 +1,6 @@
 # Flutter
 
-Flutter works using a Widget object. A Widget can be "Stateful" or "Stateless", meaning it either has state variables which affect the UI, or it doesn't. This unified object model allows you to design your own component hierarchy, and so this page will layout the front-end hierarchy of Widgets.
+Flutter works using a Widget object. A Widget can be "Stateful" or "Stateless", meaning it either has state variables which affect the UI, or it doesn't. This unified object model allows you to design your own component hierarchy, and so this page will layout the front-end hierarchy of Widgets for this project.
 
 # `main.dart`
 
