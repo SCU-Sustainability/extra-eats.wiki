@@ -1,6 +1,9 @@
 # Setup
 
 1. Install git
+
+Click here to install [Git](https://git-scm.com/downloads) for your OS.
+
 2. Install node & npm
 3. Install flutter
 3b. Add flutter to your PATH
