@@ -1,13 +1,30 @@
-# Setup (https://flutter.io/docs/get-started/install/macos)
+# Setup
 
-1. Install git
+## Install git
 
-Click here to install [Git](https://git-scm.com/downloads) for your OS.
+Click to install [Git](https://git-scm.com/downloads) for your OS.
 
-2. Install node & npm
+## Install node & npm
+
+Click [here](https://nodejs.org/en/) to install node & npm.
+
 3. Install flutter
-3b. Add flutter to your PATH. For Mac, update your bash profile with a new path:  
-export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin" . If there is an existing path set, separate the existing path with a single colon, then provide the path of flutter. To set the changes, refresh using: source $HOME/.bash_profile, or simply restart the terminal.
+
+Click [here](https://flutter.io/docs/get-started/install). Follow the instructions all the way until they require you to run `flutter new ...`.
+
+3b. Add flutter to your PATH (Mac)
+
+[Mac](https://flutter.io/docs/get-started/install/macos)
+
+For Mac, update your bash profile with a new path:  
+
+`export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin";`
+
+If there is an existing path set, separate the existing path with a single colon, then provide the path of flutter.
+
+To set the changes, refresh using: source $HOME/.bash_profile, or simply restart the terminal.
+
+
 4. Install Xcode (Mac) or Android Studio (Win)
 5. Install VS Code (Mac) [recommended]
 5. Clone the repository
