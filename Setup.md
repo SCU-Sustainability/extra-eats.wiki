@@ -39,7 +39,8 @@ Run `git clone https://github.com/jonnylin13/taste-the-waste.git` in the directo
 ## Make sure the client is running
 
 1. Make the `client/` folder your current directory.
-2. Make sure you have a device emulator running, and type `flutter run` in a terminal. 
+2. Type `flutter packages get` into a new terminal.
+3. Make sure you have a device emulator running, and type `flutter run` in a terminal. 
 
 The application should start in the emulator.
 
