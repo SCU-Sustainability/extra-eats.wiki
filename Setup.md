@@ -14,6 +14,8 @@ Click [here](https://flutter.io/docs/get-started/install).
 
 Follow the instructions all the way until they require you to generate a new project.
 
+If you're on Windows, set up a virtual device via Android Studios. (Configure > ADK)
+
 ### How to add flutter to PATH for Mac
 
 For Mac, update your bash profile with a new path:  
