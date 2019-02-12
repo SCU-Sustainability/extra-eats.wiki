@@ -31,7 +31,8 @@ Run `git clone https://github.com/jonnylin13/taste-the-waste.git` in the directo
 
 1. Make the `server/` folder your current directory.
 2. Run an `npm install`.
-3. Then run `npm start` to make sure the server starts.
+3. Create a file in 'server/' called '.env' and add the environment variables (get env var from team)
+4. Then run `npm start` to make sure the server starts.
 
 ## Make sure the client is running
 
