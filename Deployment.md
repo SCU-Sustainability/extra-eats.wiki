@@ -2,6 +2,8 @@
 
 The Express server can be deployed anywhere, we're using a Heroku instance. You have a lot of flexibility to use any Node.js host here, it's used pretty widely. Set up a free Heroku instance [here](https://www.heroku.com/).
 
+You can deploy to Heroku by logging in with your GitHub account and linking a deploy branch on this repository to the Heroku instance, which will automatically pull from the deploy branch.
+
 # Cloudinary CDN
 
 We're currently using Cloudinary as our CDN for image upload. You can set up a free account [here](https://cloudinary.com/). Consider using a different CDN provider if you can find a better solution.
