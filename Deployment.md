@@ -12,3 +12,4 @@ We're currently using Cloudinary as our CDN for image upload. You can set up a f
 
 # Once you're done
 
+Make sure to set up your `.env` file so the Node.js application has all the secret stuff to connect to all the application's services. There's a `.env.example` in the repository that lists everything you'll need to configure.
