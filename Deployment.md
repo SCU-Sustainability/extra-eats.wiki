@@ -4,6 +4,8 @@ The Express server can be deployed anywhere, we're using a Heroku instance. You 
 
 You can deploy to Heroku by logging in with your GitHub account and linking a deploy branch on this repository to the Heroku instance, which will automatically pull from the deploy branch.
 
+We are using `git subtree push` to push the subtree `server/` onto a deploy branch called `heroku`.
+
 # Cloudinary CDN
 
 We're currently using Cloudinary as our CDN for image upload. You can set up a free account [here](https://cloudinary.com/). Consider using a different CDN provider if you can find a better solution.
