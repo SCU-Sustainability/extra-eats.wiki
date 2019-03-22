@@ -5,5 +5,4 @@
 3. [Frontend Architecture](https://github.com/jonnylin13/taste-the-waste/wiki/Frontend-Architecture)
 4. [Server API](https://github.com/jonnylin13/taste-the-waste/wiki/Api-Endpoints)
 5. [Communicating with the Server](https://github.com/jonnylin13/taste-the-waste/wiki/Communicating-with-the-Server)
-6. [File Locations](https://github.com/jonnylin13/taste-the-waste/wiki/File-Locations)
-7. [Deployment](https://github.com/jonnylin13/taste-the-waste/wiki/Deployment)
+6. [Deployment](https://github.com/jonnylin13/taste-the-waste/wiki/Deployment)
