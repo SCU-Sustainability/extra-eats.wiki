@@ -14,4 +14,4 @@ You might have noticed `InheritedClient` in `actions.dart`. This is basically a 
 
 # Calling a request statically
 
-Use `Client.get()` to get a static instance of `Client`.
+Use `Client.get()` to get a static instance of `Client`. Make sure you add a model if you're trying to parse a response from the server. Image uploads are handled using multipart form requests.
