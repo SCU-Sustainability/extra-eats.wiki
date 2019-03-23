@@ -6,3 +6,4 @@
 4. [Server API](https://github.com/jonnylin13/taste-the-waste/wiki/Api-Endpoints)
 5. [Communicating with the Server](https://github.com/jonnylin13/taste-the-waste/wiki/Communicating-with-the-Server)
 6. [Deployment](https://github.com/jonnylin13/taste-the-waste/wiki/Deployment)
+7. [Future Improvements](https://github.com/jonnylin13/taste-the-waste/Future-Improvements)
