@@ -1,8 +1,6 @@
 # Git guidelines for this project
 
-If more than 4 developers ever work on this, then this will change.
-
-For now -- we'll work on branches.
+Edit: Let it be known that the Spring 2019 team did not follow these guidelines. We just committed everything to master. Sorry not sorry.
 
 # Working on an issue
 
