@@ -27,7 +27,7 @@ For Mac, update your bash profile with a new path:
 
 ## Clone the repository
 
-Run `git clone https://github.com/jonnylin13/taste-the-waste.git` in the directory of your choice.
+Run `git clone https://github.com/SCU-Sustainability/extra-eats.git` in the directory of your choice.
 
 ## Make sure server is working
 
